@@ -1,0 +1,14 @@
+{
+  "name": "@browser-hackz/llm-bridge",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && tsdown",
+    "dev": "tsx ./src/main.ts",
+    "start": "node ./build/main.mjs",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "hono": "^4.13.22"
+  }
+}

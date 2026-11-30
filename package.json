@@ -1,0 +1,20 @@
+{
+  "name": "@browser-hackz/root",
+  "type": "module",
+  "scripts": {
+    "llm-bridge:build": "pnpm --filter=@browser-hackz/llm-bridge build",
+    "llm-bridge:dev": "pnpm --filter=@browser-hackz/llm-bridge dev",
+    "llm-bridge:start": "pnpm --filter=@browser-hackz/llm-bridge start",
+    "extension:build": "pnpm --filter=@browser-hackz/extension build",
+    "extension:dev": "pnpm --filter=@browser-hackz/extension dev",
+    "format": "prettier . --write"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.10",
+    "prettier": "^3.10.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tsdown": "^0.23.7",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

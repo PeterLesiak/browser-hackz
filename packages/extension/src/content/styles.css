@@ -1,0 +1,19 @@
+#browser-hackz-selection-box {
+  position: fixed;
+  background: oklch(68.5% 0.169 237.323 / 0.2);
+  border: 2px dashed oklch(68.5% 0.169 237.323 / 0.4);
+  border-radius: 5px;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.browser-hackz-animation {
+  background: oklch(68.5% 0.169 237.323 / 0.4) !important;
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}

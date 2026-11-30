@@ -1,0 +1,2 @@
+#browser-hackz-selection-box{pointer-events:none;z-index:9999;background:oklch(68.5% .169 237.323/.2);border:2px dashed oklch(68.5% .169 237.323/.4);border-radius:5px;position:fixed}.browser-hackz-animation{animation:2s cubic-bezier(.4,0,.6,1) infinite pulse;background:oklch(68.5% .169 237.323/.4)!important}@keyframes pulse{50%{opacity:.5}}
+/*$vite$:1*/
