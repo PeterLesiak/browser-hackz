@@ -4,9 +4,9 @@
 
 </div>
 
-## Usage Guide
+### Usage Guide
 
-### 1. Host Setup (Home Machine)
+#### 1. Host Setup (Home Machine)
 
 Configure a model provider (either a local runner such as [LM Studio](https://lmstudio.ai/) or a [Google Gemini API key](https://aistudio.google.com/)), then start and expose the local bridge server:
 
@@ -18,7 +18,7 @@ Configure a model provider (either a local runner such as [LM Studio](https://lm
 
 ---
 
-### 2. Client Setup (Work Machine)
+#### 2. Client Setup (Work Machine)
 
 1. **Build the browser extension** (if the build artifacts are not already present):
    ```sh
