@@ -4,8 +4,6 @@
 
 </div>
 
-<hr>
-
 ## Usage Guide
 
 ### 1. Host Setup (Home Machine)
